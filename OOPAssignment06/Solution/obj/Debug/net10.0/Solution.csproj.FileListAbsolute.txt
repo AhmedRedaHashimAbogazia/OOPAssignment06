@@ -1,0 +1,84 @@
+c:\Users\hp\Desktop\ROUTE\03 OOP\Session 02\Assignment\OOPAssignment02\Solution\bin\Debug\net10.0\Solution.exe
+c:\Users\hp\Desktop\ROUTE\03 OOP\Session 02\Assignment\OOPAssignment02\Solution\bin\Debug\net10.0\Solution.deps.json
+c:\Users\hp\Desktop\ROUTE\03 OOP\Session 02\Assignment\OOPAssignment02\Solution\bin\Debug\net10.0\Solution.runtimeconfig.json
+c:\Users\hp\Desktop\ROUTE\03 OOP\Session 02\Assignment\OOPAssignment02\Solution\bin\Debug\net10.0\Solution.dll
+c:\Users\hp\Desktop\ROUTE\03 OOP\Session 02\Assignment\OOPAssignment02\Solution\bin\Debug\net10.0\Solution.pdb
+c:\Users\hp\Desktop\ROUTE\03 OOP\Session 02\Assignment\OOPAssignment02\Solution\obj\Debug\net10.0\Solution.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\hp\Desktop\ROUTE\03 OOP\Session 02\Assignment\OOPAssignment02\Solution\obj\Debug\net10.0\Solution.AssemblyInfoInputs.cache
+c:\Users\hp\Desktop\ROUTE\03 OOP\Session 02\Assignment\OOPAssignment02\Solution\obj\Debug\net10.0\Solution.AssemblyInfo.cs
+c:\Users\hp\Desktop\ROUTE\03 OOP\Session 02\Assignment\OOPAssignment02\Solution\obj\Debug\net10.0\Solution.csproj.CoreCompileInputs.cache
+c:\Users\hp\Desktop\ROUTE\03 OOP\Session 02\Assignment\OOPAssignment02\Solution\obj\Debug\net10.0\Solution.dll
+c:\Users\hp\Desktop\ROUTE\03 OOP\Session 02\Assignment\OOPAssignment02\Solution\obj\Debug\net10.0\refint\Solution.dll
+c:\Users\hp\Desktop\ROUTE\03 OOP\Session 02\Assignment\OOPAssignment02\Solution\obj\Debug\net10.0\Solution.pdb
+c:\Users\hp\Desktop\ROUTE\03 OOP\Session 02\Assignment\OOPAssignment02\Solution\obj\Debug\net10.0\Solution.genruntimeconfig.cache
+c:\Users\hp\Desktop\ROUTE\03 OOP\Session 02\Assignment\OOPAssignment02\Solution\obj\Debug\net10.0\ref\Solution.dll
+c:\Users\hp\Desktop\ROUTE\03 OOP\Session 03\Assignment\OOPAssignment03\Solution\bin\Debug\net10.0\Solution.exe
+c:\Users\hp\Desktop\ROUTE\03 OOP\Session 03\Assignment\OOPAssignment03\Solution\bin\Debug\net10.0\Solution.deps.json
+c:\Users\hp\Desktop\ROUTE\03 OOP\Session 03\Assignment\OOPAssignment03\Solution\bin\Debug\net10.0\Solution.runtimeconfig.json
+c:\Users\hp\Desktop\ROUTE\03 OOP\Session 03\Assignment\OOPAssignment03\Solution\bin\Debug\net10.0\Solution.dll
+c:\Users\hp\Desktop\ROUTE\03 OOP\Session 03\Assignment\OOPAssignment03\Solution\bin\Debug\net10.0\Solution.pdb
+c:\Users\hp\Desktop\ROUTE\03 OOP\Session 03\Assignment\OOPAssignment03\Solution\obj\Debug\net10.0\Solution.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\hp\Desktop\ROUTE\03 OOP\Session 03\Assignment\OOPAssignment03\Solution\obj\Debug\net10.0\Solution.AssemblyInfoInputs.cache
+c:\Users\hp\Desktop\ROUTE\03 OOP\Session 03\Assignment\OOPAssignment03\Solution\obj\Debug\net10.0\Solution.AssemblyInfo.cs
+c:\Users\hp\Desktop\ROUTE\03 OOP\Session 03\Assignment\OOPAssignment03\Solution\obj\Debug\net10.0\Solution.csproj.CoreCompileInputs.cache
+c:\Users\hp\Desktop\ROUTE\03 OOP\Session 03\Assignment\OOPAssignment03\Solution\obj\Debug\net10.0\Solution.dll
+c:\Users\hp\Desktop\ROUTE\03 OOP\Session 03\Assignment\OOPAssignment03\Solution\obj\Debug\net10.0\refint\Solution.dll
+c:\Users\hp\Desktop\ROUTE\03 OOP\Session 03\Assignment\OOPAssignment03\Solution\obj\Debug\net10.0\Solution.pdb
+c:\Users\hp\Desktop\ROUTE\03 OOP\Session 03\Assignment\OOPAssignment03\Solution\obj\Debug\net10.0\Solution.genruntimeconfig.cache
+c:\Users\hp\Desktop\ROUTE\03 OOP\Session 03\Assignment\OOPAssignment03\Solution\obj\Debug\net10.0\ref\Solution.dll
+c:\Users\hp\Desktop\ROUTE\03 OOP\Session 04\Assignment\OOPAssignment04\Solution\bin\Debug\net10.0\Solution.exe
+c:\Users\hp\Desktop\ROUTE\03 OOP\Session 04\Assignment\OOPAssignment04\Solution\bin\Debug\net10.0\Solution.deps.json
+c:\Users\hp\Desktop\ROUTE\03 OOP\Session 04\Assignment\OOPAssignment04\Solution\bin\Debug\net10.0\Solution.runtimeconfig.json
+c:\Users\hp\Desktop\ROUTE\03 OOP\Session 04\Assignment\OOPAssignment04\Solution\bin\Debug\net10.0\Solution.dll
+c:\Users\hp\Desktop\ROUTE\03 OOP\Session 04\Assignment\OOPAssignment04\Solution\bin\Debug\net10.0\Solution.pdb
+c:\Users\hp\Desktop\ROUTE\03 OOP\Session 04\Assignment\OOPAssignment04\Solution\obj\Debug\net10.0\Solution.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\hp\Desktop\ROUTE\03 OOP\Session 04\Assignment\OOPAssignment04\Solution\obj\Debug\net10.0\Solution.AssemblyInfoInputs.cache
+c:\Users\hp\Desktop\ROUTE\03 OOP\Session 04\Assignment\OOPAssignment04\Solution\obj\Debug\net10.0\Solution.AssemblyInfo.cs
+c:\Users\hp\Desktop\ROUTE\03 OOP\Session 04\Assignment\OOPAssignment04\Solution\obj\Debug\net10.0\Solution.csproj.CoreCompileInputs.cache
+c:\Users\hp\Desktop\ROUTE\03 OOP\Session 04\Assignment\OOPAssignment04\Solution\obj\Debug\net10.0\Solution.dll
+c:\Users\hp\Desktop\ROUTE\03 OOP\Session 04\Assignment\OOPAssignment04\Solution\obj\Debug\net10.0\refint\Solution.dll
+c:\Users\hp\Desktop\ROUTE\03 OOP\Session 04\Assignment\OOPAssignment04\Solution\obj\Debug\net10.0\Solution.pdb
+c:\Users\hp\Desktop\ROUTE\03 OOP\Session 04\Assignment\OOPAssignment04\Solution\obj\Debug\net10.0\Solution.genruntimeconfig.cache
+c:\Users\hp\Desktop\ROUTE\03 OOP\Session 04\Assignment\OOPAssignment04\Solution\obj\Debug\net10.0\ref\Solution.dll
+C:\Users\hp\Desktop\ROUTE\03 OOP\OOPAssignment05\Solution\bin\Debug\net10.0\Solution.exe
+C:\Users\hp\Desktop\ROUTE\03 OOP\OOPAssignment05\Solution\bin\Debug\net10.0\Solution.deps.json
+C:\Users\hp\Desktop\ROUTE\03 OOP\OOPAssignment05\Solution\bin\Debug\net10.0\Solution.runtimeconfig.json
+C:\Users\hp\Desktop\ROUTE\03 OOP\OOPAssignment05\Solution\bin\Debug\net10.0\Solution.dll
+C:\Users\hp\Desktop\ROUTE\03 OOP\OOPAssignment05\Solution\bin\Debug\net10.0\Solution.pdb
+C:\Users\hp\Desktop\ROUTE\03 OOP\OOPAssignment05\Solution\obj\Debug\net10.0\Solution.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hp\Desktop\ROUTE\03 OOP\OOPAssignment05\Solution\obj\Debug\net10.0\Solution.AssemblyInfoInputs.cache
+C:\Users\hp\Desktop\ROUTE\03 OOP\OOPAssignment05\Solution\obj\Debug\net10.0\Solution.AssemblyInfo.cs
+C:\Users\hp\Desktop\ROUTE\03 OOP\OOPAssignment05\Solution\obj\Debug\net10.0\Solution.csproj.CoreCompileInputs.cache
+C:\Users\hp\Desktop\ROUTE\03 OOP\OOPAssignment05\Solution\obj\Debug\net10.0\Solution.dll
+C:\Users\hp\Desktop\ROUTE\03 OOP\OOPAssignment05\Solution\obj\Debug\net10.0\refint\Solution.dll
+C:\Users\hp\Desktop\ROUTE\03 OOP\OOPAssignment05\Solution\obj\Debug\net10.0\Solution.pdb
+C:\Users\hp\Desktop\ROUTE\03 OOP\OOPAssignment05\Solution\obj\Debug\net10.0\Solution.genruntimeconfig.cache
+C:\Users\hp\Desktop\ROUTE\03 OOP\OOPAssignment05\Solution\obj\Debug\net10.0\ref\Solution.dll
+C:\Users\hp\Desktop\ROUTE\03 OOP\Session 05\Assignment\OOPAssignment05\Solution\bin\Debug\net10.0\Solution.exe
+C:\Users\hp\Desktop\ROUTE\03 OOP\Session 05\Assignment\OOPAssignment05\Solution\bin\Debug\net10.0\Solution.deps.json
+C:\Users\hp\Desktop\ROUTE\03 OOP\Session 05\Assignment\OOPAssignment05\Solution\bin\Debug\net10.0\Solution.runtimeconfig.json
+C:\Users\hp\Desktop\ROUTE\03 OOP\Session 05\Assignment\OOPAssignment05\Solution\bin\Debug\net10.0\Solution.dll
+C:\Users\hp\Desktop\ROUTE\03 OOP\Session 05\Assignment\OOPAssignment05\Solution\bin\Debug\net10.0\Solution.pdb
+C:\Users\hp\Desktop\ROUTE\03 OOP\Session 05\Assignment\OOPAssignment05\Solution\obj\Debug\net10.0\Solution.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hp\Desktop\ROUTE\03 OOP\Session 05\Assignment\OOPAssignment05\Solution\obj\Debug\net10.0\Solution.AssemblyInfoInputs.cache
+C:\Users\hp\Desktop\ROUTE\03 OOP\Session 05\Assignment\OOPAssignment05\Solution\obj\Debug\net10.0\Solution.AssemblyInfo.cs
+C:\Users\hp\Desktop\ROUTE\03 OOP\Session 05\Assignment\OOPAssignment05\Solution\obj\Debug\net10.0\Solution.csproj.CoreCompileInputs.cache
+C:\Users\hp\Desktop\ROUTE\03 OOP\Session 05\Assignment\OOPAssignment05\Solution\obj\Debug\net10.0\Solution.dll
+C:\Users\hp\Desktop\ROUTE\03 OOP\Session 05\Assignment\OOPAssignment05\Solution\obj\Debug\net10.0\refint\Solution.dll
+C:\Users\hp\Desktop\ROUTE\03 OOP\Session 05\Assignment\OOPAssignment05\Solution\obj\Debug\net10.0\Solution.pdb
+C:\Users\hp\Desktop\ROUTE\03 OOP\Session 05\Assignment\OOPAssignment05\Solution\obj\Debug\net10.0\Solution.genruntimeconfig.cache
+C:\Users\hp\Desktop\ROUTE\03 OOP\Session 05\Assignment\OOPAssignment05\Solution\obj\Debug\net10.0\ref\Solution.dll
+C:\Users\hp\Desktop\ROUTE\03 OOP\Session 06\Assignment\OOPAssignment06\Solution\bin\Debug\net10.0\Solution.exe
+C:\Users\hp\Desktop\ROUTE\03 OOP\Session 06\Assignment\OOPAssignment06\Solution\bin\Debug\net10.0\Solution.deps.json
+C:\Users\hp\Desktop\ROUTE\03 OOP\Session 06\Assignment\OOPAssignment06\Solution\bin\Debug\net10.0\Solution.runtimeconfig.json
+C:\Users\hp\Desktop\ROUTE\03 OOP\Session 06\Assignment\OOPAssignment06\Solution\bin\Debug\net10.0\Solution.dll
+C:\Users\hp\Desktop\ROUTE\03 OOP\Session 06\Assignment\OOPAssignment06\Solution\bin\Debug\net10.0\Solution.pdb
+C:\Users\hp\Desktop\ROUTE\03 OOP\Session 06\Assignment\OOPAssignment06\Solution\obj\Debug\net10.0\Solution.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hp\Desktop\ROUTE\03 OOP\Session 06\Assignment\OOPAssignment06\Solution\obj\Debug\net10.0\Solution.AssemblyInfoInputs.cache
+C:\Users\hp\Desktop\ROUTE\03 OOP\Session 06\Assignment\OOPAssignment06\Solution\obj\Debug\net10.0\Solution.AssemblyInfo.cs
+C:\Users\hp\Desktop\ROUTE\03 OOP\Session 06\Assignment\OOPAssignment06\Solution\obj\Debug\net10.0\Solution.csproj.CoreCompileInputs.cache
+C:\Users\hp\Desktop\ROUTE\03 OOP\Session 06\Assignment\OOPAssignment06\Solution\obj\Debug\net10.0\Solution.dll
+C:\Users\hp\Desktop\ROUTE\03 OOP\Session 06\Assignment\OOPAssignment06\Solution\obj\Debug\net10.0\refint\Solution.dll
+C:\Users\hp\Desktop\ROUTE\03 OOP\Session 06\Assignment\OOPAssignment06\Solution\obj\Debug\net10.0\Solution.pdb
+C:\Users\hp\Desktop\ROUTE\03 OOP\Session 06\Assignment\OOPAssignment06\Solution\obj\Debug\net10.0\Solution.genruntimeconfig.cache
+C:\Users\hp\Desktop\ROUTE\03 OOP\Session 06\Assignment\OOPAssignment06\Solution\obj\Debug\net10.0\ref\Solution.dll
